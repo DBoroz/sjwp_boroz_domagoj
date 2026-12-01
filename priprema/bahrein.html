@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    .red {
+      height: 300px;
+      width: 500px;
+      background-color: red;
+      position: relative;
+      top: 100px;
+      left: 100px;
+    }
+    .trokut {
+      height: 300px;
+      width: 200px;
+      background-color: white;
+      clip-path: polygon(
+        66% 0%,
+        100% 10%,
+        66% 20%,
+        100% 30%,
+        66% 40%,
+        100% 50%,
+        66% 60%,
+        100% 70%,
+        66% 80%,
+        100% 90%,
+        66% 100%
+      );
+    }
+  </style>
+  <body>
+    <div class="red">
+      <div class="trokut"></div>
+    </div>
+  </body>
+</html>
