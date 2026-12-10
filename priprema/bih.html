@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    .plava {
+      background-color: blue;
+      position: relative;
+      top: 200px;
+      left: 200px;
+      height: 300px;
+      width: 600px;
+    }
+    .zuta {
+      background-color: yellow;
+      position: absolute;
+      left: 150px;
+      height: 300px;
+      width: 300px;
+      clip-path: polygon(0% 0%, 100% 0%, 100% 100%);
+    }
+    .star {
+      width: 50px;
+      height: 50px;
+      position: absolute;
+      background-color: white;
+      clip-path: polygon(
+        50% 0%,
+        61% 35%,
+        98% 35%,
+        68% 57%,
+        79% 91%,
+        50% 70%,
+        21% 91%,
+        32% 57%,
+        2% 35%,
+        39% 35%
+      );
+    }
+    #j {
+      left: 75px;
+      top: -25px;
+    }
+    #d {
+      left: 115px;
+      top: 15px;
+    }
+    #t {
+      left: 155px;
+      top: 55px;
+    }
+    #č {
+      left: 190px;
+      top: 95px;
+    }
+    #p {
+      left: 230px;
+      top: 130px;
+    }
+    #š {
+      left: 270px;
+      top: 170px;
+    }
+    #s {
+      left: 310px;
+      top: 210px;
+    }
+    #o {
+      left: 350px;
+      top: 250px;
+    }
+  </style>
+  <body>
+    <div class="plava">
+      <div class="zuta"></div>
+      <div class="star" id="j"></div>
+      <div class="star" id="d"></div>
+      <div class="star" id="t"></div>
+      <div class="star" id="č"></div>
+      <div class="star" id="p"></div>
+      <div class="star" id="š"></div>
+      <div class="star" id="s"></div>
+      <div class="star" id="o"></div>
+    </div>
+  </body>
+</html>
