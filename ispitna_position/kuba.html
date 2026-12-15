@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body {
+      background-color: lightgray;
+    }
+    .kuba {
+      height: 250px;
+      width: 500px;
+      background-color: blue;
+      position: relative;
+      top: 200px;
+      left: 200px;
+    }
+    .bijela1 {
+      height: 50px;
+      width: 500px;
+      position: absolute;
+      top: 50px;
+      background-color: white;
+    }
+    .bijela2 {
+      height: 50px;
+      width: 500px;
+      position: absolute;
+      top: 150px;
+      background-color: white;
+    }
+    .trokut {
+      height: 250px;
+      width: 200px;
+      position: absolute;
+      background-color: red;
+      clip-path: polygon(0% 0%, 100% 50%, 0% 100%);
+      z-index: 2;
+    }
+    .star {
+      width: 100px;
+      height: 100px;
+      background-color: white;
+      top: 75px;
+      left: 25px;
+      position: absolute;
+      z-index: 3;
+      clip-path: polygon(
+        50% 0%,
+        61% 35%,
+        98% 35%,
+        68% 57%,
+        79% 91%,
+        50% 70%,
+        21% 91%,
+        32% 57%,
+        2% 35%,
+        39% 35%
+      );
+    }
+  </style>
+  <body>
+    <div class="kuba">
+      <div class="bijela1"></div>
+      <div class="bijela2"></div>
+      <div class="trokut"></div>
+      <div class="star"></div>
+    </div>
+  </body>
+</html>
